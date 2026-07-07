@@ -1,0 +1,123 @@
+/* ====================================
+   Tablet (1024px)
+==================================== */
+
+@media (max-width:1024px){
+
+    header h1{
+        font-size:24px;
+    }
+
+    #toolbar{
+
+        top:80px;
+
+        left:15px;
+
+    }
+
+    #toolbar button{
+
+        width:150px;
+
+        font-size:14px;
+
+        padding:10px;
+
+    }
+
+}
+
+/* ====================================
+   Mobile (768px)
+==================================== */
+
+@media (max-width:768px){
+
+    header{
+
+        padding:15px;
+
+    }
+
+    header h1{
+
+        font-size:20px;
+
+    }
+
+    #toolbar{
+
+        width:90%;
+
+        left:5%;
+
+        top:75px;
+
+        flex-direction:row;
+
+        flex-wrap:wrap;
+
+        justify-content:center;
+
+        gap:10px;
+
+        padding:12px;
+
+    }
+
+    #toolbar button{
+
+        width:140px;
+
+        font-size:13px;
+
+    }
+
+    footer{
+
+        font-size:12px;
+
+        padding:10px;
+
+    }
+
+}
+
+/* ====================================
+   Small Mobile (480px)
+==================================== */
+
+@media (max-width:480px){
+
+    header h1{
+
+        font-size:18px;
+
+    }
+
+    #toolbar{
+
+        top:70px;
+
+        width:95%;
+
+        left:2.5%;
+
+    }
+
+    #toolbar button{
+
+        width:100%;
+
+        font-size:14px;
+
+    }
+
+    footer p{
+
+        font-size:11px;
+
+    }
+
+}
